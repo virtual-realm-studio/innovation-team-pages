@@ -1,0 +1,26 @@
+name = "innovation-team-exam"
+main = "./worker.js"
+compatibility_date = "2026-09-08"
+workers_dev = false
+
+# 静态资源目录设为根目录
+[assets]
+directory = "./"
+
+[observability]
+enabled = false
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+persist = true
+invocation_logs = true
+
+[observability.traces]
+enabled = true
+persist = true
+head_sampling_rate = 1
+
+[placement]
+mode = "smart"
