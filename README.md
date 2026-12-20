@@ -5,7 +5,7 @@
 
 ## 项目简介
 
-创新队官网，纯静态展示页面。页面全部写在单文件 `index.html` 中（HTML、CSS、JavaScript 不拆分、无构建步骤），用于展示团队理念、队伍阵容等内容，支持中文 / 英文双语切换。
+创新队官网，线上地址为 <https://cxdx.dpdns.org/>，纯静态展示页面。页面全部写在单文件 `index.html` 中（HTML、CSS、JavaScript 不拆分、无构建步骤），用于展示团队理念、队伍阵容等内容，支持中文 / 英文双语切换。
 
 页面包含仅前端演示的登录 / 注册弹窗（数据只存在浏览器 localStorage），并在首屏与页面底部提供考试站点入口，点击按钮后跳转到 <https://kh.cxdx.dpdns.org/>。
 
@@ -64,7 +64,7 @@ python3 -m http.server 8000
 wrangler deploy
 ```
 
-部署行为以 `wrangler.toml` 为准：把 `./` 目录作为静态资源上传，`_redirects` 随静态资源生效（根路径与已存在的文件直接返回，其余路径 302 到 `/`）。由于 `workers_dev = false`，不会启用 workers.dev 默认域名，线上访问域名需在 Cloudflare 侧配置（本仓库未声明 routes 或自定义域名）。
+部署行为以 `wrangler.toml` 为准：把 `./` 目录作为静态资源上传，`_redirects` 随静态资源生效（根路径与已存在的文件直接返回，其余路径 302 到 `/`）。由于 `workers_dev = false`，不会启用 workers.dev 默认域名，官网线上地址为 <https://cxdx.dpdns.org/>（域名在 Cloudflare 侧配置，本仓库未声明 routes 或自定义域名）；页面入口中的考试站点为 <https://kh.cxdx.dpdns.org/>。
 
 ## 语言与文案维护
 
